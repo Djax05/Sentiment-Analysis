@@ -16,7 +16,7 @@ class Settings(BaseSettings):
     api_description: str = "API for sentiment analysis and emotion detection."
 
     class Config:
-        env_file = ".venv"
+        env_file = ".env"
 
 
 settings = Settings()
